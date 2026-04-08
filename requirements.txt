@@ -1,0 +1,18 @@
+# Web scraping
+requests
+beautifulsoup4
+lxml
+
+# Data & ML
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+
+# NLP
+vaderSentiment
+
+# Jupyter
+jupyter
+ipykernel
